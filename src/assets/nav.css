@@ -1,0 +1,90 @@
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-primary);
+    padding: 0.5rem 1rem;
+}
+
+nav .logo {
+    display: flex;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+nav .logo .logo-image {
+    font-size: 0.8rem;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    overflow: hidden;
+}
+
+.nav-links {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links button {
+    text-decoration: none;
+    color: var(--color-primary);
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: var(--border-radius);
+}
+
+.nav-links .dashboard-btn {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+    font-weight: bold;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+}
+
+.nav-links .dashboard-btn{
+    position: relative;
+}
+
+.nav-links .dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+}
+
+.nav-links .dropdown .dropdown-content {
+    margin-right: 20px;
+    color: red;
+    display: none;
+    width: 100%;
+}
+
+.nav-links .dropdown .dropdown-content button{
+    width: 100%;
+    border-radius: 0px;
+    z-index: 1000;
+}
+
+.nav-links .dashboard-btn:hover {
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.nav-links .dashboard-btn:hover .dropdown .dropdown-content,
+.nav-links .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.nav-links .dropdown-content:last-child button{
+    color: var(--color-light);
+    background-color: var(--color-error);
+    border-radius: 0 0 var(--border-radius) var(--border-radius);
+}

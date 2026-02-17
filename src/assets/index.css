@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* Color Pallete */
+    --color-primary: #0D21A1;
+    --color-secondary: #011638;
+    --color-accent: #EEC643;
+    --color-light: #eff0f2;
+    --color-dark: #141414;
+
+    --color-error: #ff4d4d;
+    --color-warning: #ffcc00;
+    --color-success: #4CAF50;
+
+    /* Var */
+    --border-radius: 0.5rem;
+}
+
+html, body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-light);
+    color: var(--color-dark);
+    height: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 1rem;
+    margin: 0 auto;
+}
+
+.list-box {
+    padding: 16px;
+    margin-bottom: 16px;
+    border: 0.25rem solid var(--color-accent);
+    border-radius: var(--border-radius);
+    background-color: var(--color-accent);
+    list-style: none;
+}
+
+.list-box h3,
+.list-box h2 {
+    color: var(--color-primary);
+}
+
+.list-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.list-btn,
+.list-box button {
+    color: var(--color-light);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius);
+    background-color: var(--color-primary);
+    cursor: pointer;
+}
+
+.list-box textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: var(--color-light);
+    resize: none;
+}
+
+.form-box {
+    max-width: 800px;
+    padding: 2rem;
+    margin: 2rem auto;
+    border-radius: var(--border-radius);
+    background-color: var(--color-primary);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-box table {
+    width: 100%;
+    border-collapse: collapse;;
+}
+
+.form-box h2 {
+    color: var(--color-accent);
+    margin-bottom: 1rem;
+}
+
+.form-box th {
+    text-align: left;
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    color: var(--color-light);
+}
+
+.form-box input,
+.form-box select {
+    height: 2.5rem;
+    width: 90%;
+    padding: 0.5rem;
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: var(--color-light);
+}
+
+.form-box input[type="text"] {
+    width: 100%;
+}
+
+.form-box button[type="submit"] {
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--color-primary);
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: var(--color-accent);
+    cursor: pointer;
+}
